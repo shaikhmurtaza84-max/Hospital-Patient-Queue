@@ -1,0 +1,90 @@
+{
+  "next_id": 6,
+  "next_token": 7,
+  "patients": [
+    {
+      "pid": 1,
+      "name": "ali",
+      "age": 16,
+      "severity": 3,
+      "problem": "flu",
+      "token": 1,
+      "waiting": true,
+      "history": []
+    },
+    {
+      "pid": 3,
+      "name": "fatima",
+      "age": 23,
+      "severity": 3,
+      "problem": "flu",
+      "token": 4,
+      "waiting": true,
+      "history": [
+        "Serious: maleria"
+      ]
+    },
+    {
+      "pid": 4,
+      "name": "Haji Rehman",
+      "age": 23,
+      "severity": 3,
+      "problem": "heart disease",
+      "token": 5,
+      "waiting": true,
+      "history": []
+    },
+    {
+      "pid": 2,
+      "name": "kashif",
+      "age": 27,
+      "severity": 1,
+      "problem": "brain injury",
+      "token": 2,
+      "waiting": false,
+      "history": [
+        "Critical: brain injury"
+      ]
+    }
+  ],
+  "undo": [
+    [
+      "register",
+      4,
+      null
+    ],
+    [
+      "revisit",
+      3,
+      [
+        2,
+        "maleria"
+      ]
+    ],
+    [
+      "serve",
+      3,
+      null
+    ],
+    [
+      "serve",
+      2,
+      null
+    ],
+    [
+      "register",
+      3,
+      null
+    ],
+    [
+      "register",
+      2,
+      null
+    ],
+    [
+      "register",
+      1,
+      null
+    ]
+  ]
+}
